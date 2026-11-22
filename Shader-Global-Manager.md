@@ -42,15 +42,15 @@ When using the Shader Global Manager, there are a plethora of built in functions
 **use_pausable_time(active:bool)**
 ***
 Enables and disables the pausable time shaders use in place of the default TIME variable.
-
+***
 **set_light_dim(active:bool,light_diminish_curve:float = 5.5,min_light:float = 0.0, max_light:float = 6.0)**
 ***
 Toggles light diminishing and allows specific global values in the fog to be changed. Active is the only required parameter.
-
+***
 **set_fog (active:bool,fog_modulate:Color = Color.BLACK,fog_diminish_curve:float = 1.0,min_fog:float = 0.0, max_fog:float = 8.0
 ***
 Acts similarly to set_light_dim, makes changes to the fog parameters.
-
+***
 **set_lightmap(lmap:Texture2D,dmap:Texture2D,maporigin:Vector2,mapsize:Vector2)**
 ***
 Sets the lightmap and diminishmap along with the lightmap origin and size. Useful if you prefer to rely on global lightmaps!
