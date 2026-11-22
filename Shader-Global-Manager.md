@@ -39,7 +39,7 @@ When using the Shader Global Manager, there are a plethora of built in functions
 
 ***
 
-****use_pausable_time(active:bool
+**use_pausable_time(active:bool)**
 ***
 Enables and disables the pausable time shaders use in place of the default TIME variable.
 
