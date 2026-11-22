@@ -1,1 +1,2 @@
-Welcome to the godot-doom-esque-visuals wiki!
+# Welcome!
+Welcome to the Doom-esque Visuals Shader Pack documentation! This is an in-depth wiki here for those looking to use the shaders found in the pack to their fullest in order to replicate the look of the software renderers used for early pseudo-3D raycaster games. 
