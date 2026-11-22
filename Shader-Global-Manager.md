@@ -1,0 +1,2 @@
+This resource built into the Doomesque Shaders Pack will enable many particular features in the Doomesque Shaders Pack! Though it is built into the Godot Doomesque Shaders repo, the user may need to do some extra work to get it imported into another project. This will also help set up some shader globals many of these shaders rely on to work at their best!
+# Porting Shader Global Manager into a New Project
