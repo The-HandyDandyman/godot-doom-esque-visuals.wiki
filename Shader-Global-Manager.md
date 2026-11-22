@@ -37,18 +37,20 @@ This resource built into the Doomesque Shaders Pack will enable many particular 
 # Built-In-Functions
 When using the Shader Global Manager, there are a plethora of built in functions which are worth keeping in mind when using GDScript: thanks to the Shader Global Manager being part of the autoload, the user may call these functions whenever the time calls for it!
 
-****use_pausable_time(active:bool)****
-	Enables and disables the pausable time shaders use in place of the default TIME variable.
+***
+
+****use_pausable_time(active:bool
+***
+Enables and disables the pausable time shaders use in place of the default TIME variable.
 
 **set_light_dim(active:bool,light_diminish_curve:float = 5.5,min_light:float = 0.0, max_light:float = 6.0)**
-	Toggles light diminishing and allows specific global values in the fog to be changed. Active is the only required parameter.
+***
+Toggles light diminishing and allows specific global values in the fog to be changed. Active is the only required parameter.
 
-**set_fog (active:bool,fog_modulate:Color = Color.BLACK,fog_diminish_curve:float = 1.0,min_fog:float = 0.0, max_fog:float = 8.0)**
-	Acts similarly to set_light_dim, makes changes to the fog parameters.
+**set_fog (active:bool,fog_modulate:Color = Color.BLACK,fog_diminish_curve:float = 1.0,min_fog:float = 0.0, max_fog:float = 8.0
+***
+Acts similarly to set_light_dim, makes changes to the fog parameters.
 
 **set_lightmap(lmap:Texture2D,dmap:Texture2D,maporigin:Vector2,mapsize:Vector2)**
-	Sets the lightmap and diminishmap along with the lightmap origin and size. Useful if you prefer to rely on global lightmaps!
-
-
-
-
+***
+Sets the lightmap and diminishmap along with the lightmap origin and size. Useful if you prefer to rely on global lightmaps!
