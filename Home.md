@@ -6,7 +6,7 @@ This wiki is split into multiple sections as many of these shaders are intertwin
 * Flat sky-walls using MeshInstance3D
 * Terrain made with MeshInstance3Ds and textured with the triplanar shader
 * Dithered transparency effects
-* Palette swapping
+* Palette swapping and palette scrolling/cycling
 * Lightmaps that affect your sprites and terrain using shader globals
 * Post-processing effects such as the limited color palette & scene transitions
 
