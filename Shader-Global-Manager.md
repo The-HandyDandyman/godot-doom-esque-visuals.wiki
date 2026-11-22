@@ -16,6 +16,8 @@ This resource built into the Doomesque Shaders Pack will enable many particular 
 | color_banding | bool | true |
 | color_bands | int | 16 |
 | fog_diminish_curve | float | 1.0 |
-
+| fog_diminishing | bool | false |
+| fog_max_diminish | float | 8.0 |
+| fog_min_diminish | float | 0.0 |
 
 
