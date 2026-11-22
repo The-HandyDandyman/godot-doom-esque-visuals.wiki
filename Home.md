@@ -86,7 +86,7 @@ https://medium.com/@jmickle_/writing-a-doom-style-shader-for-unity-63fa13678634
 * Created the Pixel Operator font used throughout the example scenes. https://www.dafont.com/pixel-operator.font
 
 **Sonic Team Junior**
-* Created the default palette which is the same default palette found in Sonic Robo Blast 2 and Dr. Robotnik’s Ring Racers
+* Created the default palette which is pulled from Sonic Robo Blast 2. Also responsible for all of the "prefcolors" used to demonstrate palette swapping
 
 **GDQuest (Tyson Tan, Thibaud Goiffon)**
 * Created the Sophia character along with the model that was modified for use in the symmetrical spritesheet example
