@@ -24,6 +24,6 @@ If you do not know this information, please refer to Godot’s documentation at 
 ## Recommended Resources
 * If you plan on using pre-existing art assets besides the ones provided here, it is recommended you try using OpenGameArt to find useful assets. https://opengameart.org/
 * If you plan on making your own custom sprites or textures, there are a couple of resources that are recommended:
-* * _**GIMP**_ (https://www.gimp.org) Image editing software, indexed dithering is especially useful for this aesthetic
-* * _**Aseprite **_ OR _**Libresprite**_ (https://www.aseprite.org/, https://libresprite.github.io) Open source sprite art programs
-* * _**Blender **_ (https://www.blender.org/) Popular modeling software, great for mimicking early CG & creating pre-rendered images
+  * _**GIMP**_ (https://www.gimp.org) Image editing software, indexed dithering is especially useful for this aesthetic
+  * _**Aseprite **_ OR _**Libresprite**_ (https://www.aseprite.org/, https://libresprite.github.io) Open source sprite art programs
+  * _**Blender **_ (https://www.blender.org/) Popular modeling software, great for mimicking early CG & creating pre-rendered images
