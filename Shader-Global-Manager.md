@@ -38,7 +38,7 @@ This resource built into the Doomesque Shaders Pack will enable many particular 
 When using the Shader Global Manager, there are a plethora of built in functions which are worth keeping in mind when using GDScript: thanks to the Shader Global Manager being part of the autoload, the user may call these functions whenever the time calls for it!
 
 ****use_pausable_time(active:bool)****
- 	Enables and disables the pausable time shaders use in place of the default TIME variable.
+	Enables and disables the pausable time shaders use in place of the default TIME variable.
 
 **set_light_dim(active:bool,light_diminish_curve:float = 5.5,min_light:float = 0.0, max_light:float = 6.0)**
 	Toggles light diminishing and allows specific global values in the fog to be changed. Active is the only required parameter.
