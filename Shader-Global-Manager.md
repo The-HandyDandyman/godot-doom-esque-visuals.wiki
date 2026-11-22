@@ -47,7 +47,7 @@ Enables and disables the pausable time shaders use in place of the default TIME 
 
 Toggles light diminishing and allows specific global values in the fog to be changed. Active is the only required parameter.
 ***
-**set_fog (active:bool,fog_modulate:Color = Color.BLACK,fog_diminish_curve:float = 1.0,min_fog:float = 0.0, max_fog:float = 8.0
+**set_fog (active:bool,fog_modulate:Color = Color.BLACK,fog_diminish_curve:float = 1.0,min_fog:float = 0.0, max_fog:float = 8.0)**
 
 Acts similarly to set_light_dim, makes changes to the fog parameters.
 ***
