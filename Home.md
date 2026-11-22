@@ -12,7 +12,7 @@ This wiki is split into multiple sections as many of these shaders are intertwin
 
 If you need to find any specific section, look through the Pages tab and scroll until you find what you are looking for.
 # Before You Begin
-Before taking the time to go through this guide, it is expected you are at least somewhat prepared for the task at hand.
+Before taking the time to go through this wiki in depth, it is expected you are at least somewhat prepared for the task at hand.
 
 ## Prerequisites 
 The reader is expected to have some level of knowledge in regards to Godot’s user interface and the GDScript programming language, along with some level of knowledge regarding image editing software. Knowledge regarding the shading language (GLSL), the usage of shaders in the engine and usage of art programs is recommended but not required.
