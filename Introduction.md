@@ -11,4 +11,5 @@ This wiki is split into multiple sections as many of these shaders are intertwin
 * Palette swapping
 * Lightmaps that affect your sprites and terrain using shader globals
 * Post-processing effects such as the limited color palette & scene transitions
-As this will be a very long document, all of the aforementioned sections will be attached to the Table of Contents.
+
+If you need to find any specific section, I highly recommend looking through the Pages tab.
