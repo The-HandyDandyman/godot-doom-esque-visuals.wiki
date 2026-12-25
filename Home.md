@@ -36,7 +36,7 @@ If you do not know this information, please refer to Godot’s documentation at 
 * Created the basis for the directional sprite shader https://www.reddit.com/r/godot/comments/13fgdek/shader_only_8_directional_billboarding/
 
 **@tentabrobpy** (Godot Shaders) 
-* Created the original “sky wall” shader, assisted with touching up the directional sprite shader https://godotshaders.com/shader/n64-style-skybox/
+* Created the original “sky wall” shader (responsible for the Screen Space projection), assisted with touching up the directional sprite shader https://godotshaders.com/shader/n64-style-skybox/
 
 **@ALT_OhDude** (Godot Shaders) 
 * Created the Adapt to Palette shader https://godotshaders.com/shader/adapt-to-palette/
@@ -71,6 +71,10 @@ https://godotshaders.com/shader/quake-style-fluid/
 * Created the Pixel Melt shader modified and used for the melting transition
 https://godotshaders.com/shader/pixel-melt/
 
+**@CharlieWagner** (Godot Shaders)
+- Created the spatial panoramic shader used as the basis for the Panoramic projection mode in the sky material.
+https://godotshaders.com/shader/spatial-panoramic-skybox-shader/
+
 **@APirateHat** (itch.io)
 * Created the Godot Plushie model that was then modified for use in asymmetrical spritesheet example https://apiratehat.itch.io/godot-plushie-3d-character
 
@@ -81,6 +85,10 @@ https://mb.srb2.org/addons/maxwellcleancolors-a-palette-mod.5754/
 **Jazz Mickle** (Medium)
 * Documented implementation of light diminishing into Unity using shaders, used as reference when implementing light diminishing and fog 
 https://medium.com/@jmickle_/writing-a-doom-style-shader-for-unity-63fa13678634
+
+**Bunny83** (Unity Forums)
+* Shared a look at their DoomSky material which is used as a basis for the Cylindrical Projection mode on the sky shader.
+https://discussions.unity.com/t/doom-style-billard-sprite-skybox-without-perspective-warping/207573/2
 
 **Jayvee Enaguas** (DaFont)
 * Created the Pixel Operator font used throughout the example scenes. https://www.dafont.com/pixel-operator.font
